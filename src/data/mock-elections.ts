@@ -1,0 +1,75 @@
+import { Election } from "@/types/election";
+
+export const mockElections: Election[] = [
+  {
+    id: "ge-2024",
+    name: "18th Lok Sabha General Election",
+    year: 2024,
+    type: "general",
+    status: "completed",
+    totalSeats: 543,
+    totalVoters: 968000000,
+    turnoutPercentage: 65.8,
+    date: "2024-06-04",
+    results: [
+      { partyId: "bjp", seatsWon: 240, seatContested: 441, voteShare: 36.6, leadingIn: 0 },
+      { partyId: "inc", seatsWon: 99, seatContested: 328, voteShare: 21.2, leadingIn: 0 },
+      { partyId: "sp", seatsWon: 37, seatContested: 71, voteShare: 4.6, leadingIn: 0 },
+      { partyId: "tmc", seatsWon: 29, seatContested: 48, voteShare: 4.2, leadingIn: 0 },
+      { partyId: "dmk", seatsWon: 22, seatContested: 23, voteShare: 1.8, leadingIn: 0 },
+      { partyId: "tdp", seatsWon: 16, seatContested: 25, voteShare: 1.7, leadingIn: 0 },
+      { partyId: "jdu", seatsWon: 12, seatContested: 16, voteShare: 1.2, leadingIn: 0 },
+      { partyId: "others", seatsWon: 88, seatContested: 400, voteShare: 28.7, leadingIn: 0 },
+    ],
+  },
+  {
+    id: "ge-2019",
+    name: "17th Lok Sabha General Election",
+    year: 2019,
+    type: "general",
+    status: "completed",
+    totalSeats: 543,
+    totalVoters: 912000000,
+    turnoutPercentage: 67.4,
+    date: "2019-05-23",
+    results: [
+      { partyId: "bjp", seatsWon: 303, seatContested: 437, voteShare: 37.4, leadingIn: 0 },
+      { partyId: "inc", seatsWon: 52, seatContested: 421, voteShare: 19.5, leadingIn: 0 },
+      { partyId: "dmk", seatsWon: 24, seatContested: 24, voteShare: 1.8, leadingIn: 0 },
+      { partyId: "tmc", seatsWon: 22, seatContested: 62, voteShare: 4.1, leadingIn: 0 },
+      { partyId: "others", seatsWon: 142, seatContested: 500, voteShare: 37.2, leadingIn: 0 },
+    ],
+  },
+  {
+    id: "ge-2014",
+    name: "16th Lok Sabha General Election",
+    year: 2014,
+    type: "general",
+    status: "completed",
+    totalSeats: 543,
+    totalVoters: 834000000,
+    turnoutPercentage: 66.4,
+    date: "2014-05-16",
+    results: [
+      { partyId: "bjp", seatsWon: 282, seatContested: 428, voteShare: 31.0, leadingIn: 0 },
+      { partyId: "inc", seatsWon: 44, seatContested: 464, voteShare: 19.3, leadingIn: 0 },
+      { partyId: "aap", seatsWon: 4, seatContested: 432, voteShare: 2.1, leadingIn: 0 },
+      { partyId: "tmc", seatsWon: 34, seatContested: 130, voteShare: 3.8, leadingIn: 0 },
+      { partyId: "others", seatsWon: 179, seatContested: 500, voteShare: 43.8, leadingIn: 0 },
+    ],
+  },
+];
+
+// Dashboard live stats (simulated)
+export const liveStats = {
+  totalConstituencies: 543,
+  totalCandidates: 8360,
+  averageTurnout: 65.8,
+  resultsDecided: 543,
+  leadingParty: "BJP",
+  lastUpdated: new Date().toISOString(),
+  dataPointsAnalyzed: 2450000,
+  aiInsightsGenerated: 15678,
+  misinfoDetected: 342,
+  usersServed: 1250000,
+};
